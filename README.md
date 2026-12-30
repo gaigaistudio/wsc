@@ -44,3 +44,18 @@ Claude、OpenAI、Gemini这些都是闭源大模型，他们的安全机制非�
 
 ![无审查大模型](uncensored4.jpg)
 
+## 把无审查大模型API对接到AI Agent工具
+
+无审查大模型的大脑已经有了，下面就是要把大脑和身体对接起来。AI Agent工具我这里推荐的是OpenCode，让然你也可以使用其他Agent，OpenCode是一款免费开源的AI Agent，无需注册无需登陆，下载安装就能用，其内置了几款免费的模型，有使用量限制，我们需要大量Token或者使用第三方无审查大模型的话就需要对接API。
+
+OpenCode目前在设置中不能直接填入Base Url、API Key、Model ID这三项进行调用，要想调用非内置的第三方API非常简单，跟它说句话就行了。
+
+![无审查大模型](uncensored5.jpg)
+
+等OpenCode执行完之后，就可以选择这款无审查大模型进行干活儿了。
+
+这样就完成的无审查大模型的API购买以及对接到OpenCode的操作，赶紧利用无审查大模型对自己的网站进行安全审查，挖掘以下漏洞进行修复吧！
+
+ **[立即进入秀儿AI官网注册购买无审查大模型API！](https://xiu.ai/zh/?ref=LH2W5Y7P)**
+
+ [2027便宜的MiniMax H3中转站推荐！大尺度视频生成首选！稳定靠谱](https://github.com/gaigaistudio/minimaxh3z)
