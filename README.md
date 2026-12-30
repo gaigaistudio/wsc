@@ -44,6 +44,8 @@ Claude、OpenAI、Gemini这些都是闭源大模型，他们的安全机制非�
 
 ![无审查大模型](uncensored4.jpg)
 
+这家中转站用起来还是比较稳的，使用[大模型API检测注水检测工具](https://apitest.bashige.com/)测试，满血不掺水。
+
 ## 把无审查大模型API对接到AI Agent工具
 
 无审查大模型的大脑已经有了，下面就是要把大脑和身体对接起来。AI Agent工具我这里推荐的是OpenCode，让然你也可以使用其他Agent，OpenCode是一款免费开源的AI Agent，无需注册无需登陆，下载安装就能用，其内置了几款免费的模型，有使用量限制，我们需要大量Token或者使用第三方无审查大模型的话就需要对接API。
