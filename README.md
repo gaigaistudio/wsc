@@ -40,7 +40,7 @@ Claude、OpenAI、Gemini这些都是闭源大模型，他们的安全机制非�
 
 ![无审查大模型](uncensored3.jpg)
 
-充值后，我们在API密钥页面创建一个API Key，这个相当于我们调用API的钥匙。  官方的Base Url地址是：https://router-api.xiu.ai/v1，在网站首页能够看到。最后再选择一款想用的模型，找到Model ID，例如：deepseek-v4.1-flash-1214-uncensored-fast。这样我们就凑齐了大模型API调用的三要素了。
+充值后，我们在API密钥页面创建一个API Key，这个相当于我们调用API的钥匙。  官方的Base Url地址在网站首页能够看到。最后再选择一款想用的模型，找到Model ID，例如：deepseek-v4.1-flash-1214-uncensored-fast。这样我们就凑齐了大模型API调用的三要素了。
 
 ![无审查大模型](uncensored4.jpg)
 
