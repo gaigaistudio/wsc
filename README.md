@@ -62,4 +62,6 @@ OpenCode目前在设置中不能直接填入Base Url、API Key、Model ID这三�
 
  **[立即进入秀儿AI官网注册购买无审查大模型API！](https://xiu.ai/zh/?ref=LH2W5Y7P)**
 
+ 2026年12月31日更新：平台全面屏蔽中国大陆、香港、澳门IP访问，如有需要使用无审查大模型的，请使用VPN。
+
  [2027便宜的MiniMax H3中转站推荐！大尺度视频生成首选！稳定靠谱](https://github.com/gaigaistudio/minimaxh3z)
