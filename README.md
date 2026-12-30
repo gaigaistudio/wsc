@@ -24,3 +24,16 @@ Claude、OpenAI、Gemini这些都是闭源大模型，他们的安全机制非�
 
 所以，购买无审查大模型API是性价比较高的使用方式。这里我介绍一家我自己花钱使用并且体验比较好的无审查大模型供应商——**[秀儿AI](https://xiu.ai/zh/?ref=LH2W5Y7P)**！
 
+## 无审查大模型API购买教程
+
+**[秀儿AI](https://xiu.ai/zh/?ref=LH2W5Y7P)**是一家大模型中转聚合平台，里边汇集了Gemini、Claude、OpenAI等美国大模型，以及DeepSeek、Qwen、GLM等中国开源大模型，其中的无审查大模型型号分别为：
+
+- glm-5.3-uncensored
+- deepseek-v4.1-flash-1214-uncensored-fast
+- qwen4-35b-a3b-uncensored
+
+这三款无审查大模型都是中国顶级的最新型号的开源模型，平台拥有数台高性能服务器自部署，经我实际测试，稳定性超级好，用了一周时间也没出现卡壳现象。在价格方面，这几款无审查大模型的API调用费达到了官方价格的6折！性价比贼高！
+
+![无审查大模型](uncensored2.jpg)
+
+我们首先进入 **[秀儿AI官方网站](https://xiu.ai/zh/?ref=LH2W5Y7P)** 注册一个账号，
