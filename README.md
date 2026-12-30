@@ -26,7 +26,7 @@ Claude、OpenAI、Gemini这些都是闭源大模型，他们的安全机制非�
 
 ## 无审查大模型API购买教程
 
-**[秀儿AI](https://xiu.ai/zh/?ref=LH2W5Y7P)**是一家大模型中转聚合平台，里边汇集了Gemini、Claude、OpenAI等美国大模型，以及DeepSeek、Qwen、GLM等中国开源大模型，其中的无审查大模型型号分别为：
+ **[秀儿AI](https://xiu.ai/zh/?ref=LH2W5Y7P)** 是一家大模型中转聚合平台，里边汇集了Gemini、Claude、OpenAI等美国大模型，以及DeepSeek、Qwen、GLM等中国开源大模型，其中的无审查大模型型号分别为：
 
 - glm-5.3-uncensored
 - deepseek-v4.1-flash-1214-uncensored-fast
@@ -36,4 +36,7 @@ Claude、OpenAI、Gemini这些都是闭源大模型，他们的安全机制非�
 
 ![无审查大模型](uncensored2.jpg)
 
-我们首先进入 **[秀儿AI官方网站](https://xiu.ai/zh/?ref=LH2W5Y7P)** 注册一个账号，
+我们首先进入 **[秀儿AI官方网站](https://xiu.ai/zh/?ref=LH2W5Y7P)** 注册一个账号，可以用Email邮箱或者谷歌账号，或者苹果账号都行。注册完账号后先进行充值，平台支持支付宝、微信、加密货币、万事达Visa信用卡付款，现在网络安全如此严峻，考虑的用户隐私安全以及资金安全，不想使用自己银行账号付款的话，可以使用 **[万事达Visa虚拟信用卡支付](https://kakacard.vccbus.com/)** ，随用随充，即使卡片信息遭到泄露，也能避免我们实体银行账户内的资金损失。平台起充金额10美元。
+
+
+
