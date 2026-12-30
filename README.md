@@ -48,7 +48,7 @@ Claude、OpenAI、Gemini这些都是闭源大模型，他们的安全机制非�
 
 无审查大模型的大脑已经有了，下面就是要把大脑和身体对接起来。AI Agent工具我这里推荐的是OpenCode，让然你也可以使用其他Agent，OpenCode是一款免费开源的AI Agent，无需注册无需登陆，下载安装就能用，其内置了几款免费的模型，有使用量限制，我们需要大量Token或者使用第三方无审查大模型的话就需要对接API。
 
-OpenCode目前在设置中不能直接填入Base Url、API Key、Model ID这三项进行调用，要想调用非内置的第三方API非常简单，跟它说句话就行了。
+OpenCode目前在设置中不能直接填入Base Url、API Key、Model ID这三项进行调用，要想调用非内置的第三方API非常简单，跟它说句话就行了。例如“把以下大模型API信息对接到OpenCode并启用：    Base URL：https://router-api.xiu.ai/v1        API Key：sk-Lg51gz1cgXlNuOm*********************      Model ID：deepseek-v4.1-flash-1214-uncensored-fast”。
 
 ![无审查大模型](uncensored5.jpg)
 
