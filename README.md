@@ -46,7 +46,7 @@ Claude、OpenAI、Gemini这些都是闭源大模型，他们的安全机制非�
 
 ![无审查大模型](uncensored4.jpg)
 
-这家中转站用起来还是比较稳的，使用[大模型API检测注水检测工具](https://apitest.bashige.com/)测试，满血不掺水。
+这家中转站用起来还是比较稳的，使用大模型API检测注水检测工具测试，满血不掺水。
 
 ## 把无审查大模型API对接到AI Agent工具
 
